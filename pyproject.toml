@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pharmacy-inventory-platform"
+version = "0.1.0"
+description = "Dependency-free pharmacy inventory platform: batches, FEFO dispensing, procurement, pricing, reporting, analytics, CLI and API-like interface."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ammar" }]
+dependencies = []
+
+[project.scripts]
+pharmacy-inventory = "pharmacy_inventory.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["pharmacy_inventory*"]
