@@ -34,7 +34,7 @@ API-like dispatch interface suitable for embedding behind a web framework.
 ## Quick start
 
 ```bash
-cd project67-pharmacy-inventory-platform
+cd pharmacy-inventory-platform
 python3 -m pharmacy_inventory.cli demo
 python3 -m pharmacy_inventory.cli seed --db /tmp/pharmacy.json
 python3 -m pharmacy_inventory.cli report --db /tmp/pharmacy.json
@@ -100,4 +100,4 @@ MIT — see [LICENSE](LICENSE).
 
 ![Pharmacy Inventory Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=pharmacy-inventory-platform&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
